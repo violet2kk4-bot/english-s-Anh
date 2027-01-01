@@ -1,0 +1,26 @@
+{
+  "name": "SpeakAI — Luyện Nói Tiếng Anh",
+  "short_name": "SpeakAI",
+  "description": "Luyện nói và gõ 1.468 mẫu câu tiếng Anh giao tiếp có phiên âm, ôn tập ngắt quãng và luyện cặp âm.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0f766e",
+  "background_color": "#f8fafc",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
